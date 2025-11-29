@@ -3,7 +3,30 @@ import { Carousel } from 'primereact/carousel'
 import { Image } from 'primereact/image'
 import { Panel } from 'primereact/panel'
 
-function PerritosCarousel({ perritos, razas }) {
+function PerritosCarousel({ perritos }) {
+
+    const responsiveOptions = [
+        {
+            breakpoint: '1400px',
+            numVisible: 2,
+            numScroll: 2
+        },
+        {
+            breakpoint: '1199px',
+            numVisible: 4,
+            numScroll: 4
+        },
+        {
+            breakpoint: '767px',
+            numVisible: 2,
+            numScroll: 2
+        },
+        {
+            breakpoint: '575px',
+            numVisible: 1,
+            numScroll: 1
+        }
+    ];
 
     const productTemplate = (perrito) => {
         const raza = "Raza: " + perrito.raza
@@ -27,7 +50,8 @@ function PerritosCarousel({ perritos, razas }) {
     return (
         <Carousel value={perritos} 
         numVisible={4} numScroll={4} 
-        itemTemplate={productTemplate} />
+        itemTemplate={productTemplate} 
+        responsiveOptions={responsiveOptions}/>
     )
 }
 
