@@ -14,13 +14,13 @@ function HomeContainer() {
                 >
 
                     <p className="m-0 text-start lh-base">
-                        Esta aplicación está diseñada para los amantes de los animales.
+                        Esta aplicación está diseñada para los amantes de los perros (profe pa la otra ponga una api de gatos).
                         Utilizando la API pública de <strong>Dog CEO</strong>, se pueden descubrir
                         imágenes aleatorias de diferentes razas de perros, y explorar el listado de razas
                         con las que cuenta la API.
                     </p>
 
-                    <div className="mt-4 p-2 bg-light rounded text-start">
+                    <div className="mt-4 p-2 rounded text-start">
                         <h5 className="mb-2 mt-0 text-primary">Desarrollado por</h5>
                         <p className="m-0"><strong>Natán Apablaza</strong></p>
                     </div>

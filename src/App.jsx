@@ -12,8 +12,8 @@ function App() {
       url: "/"
     },
     {
-      label: 'Perritos',
-      url: "/perritos"
+      label: 'Implementación',
+      url: "/implementacion"
     },
   ]
 
@@ -25,7 +25,7 @@ function App() {
       <div className="row mt-3">
         <Routes>
           <Route path="/" element={<HomeContainer></HomeContainer>}></Route>
-          <Route path="/perritos" element={<PerritosContainer/>}></Route>
+          <Route path="/implementacion" element={<PerritosContainer/>}></Route>
         </Routes>
       </div>
     </div>

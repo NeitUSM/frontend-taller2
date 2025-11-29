@@ -4,10 +4,9 @@ import { Panel } from 'primereact/panel'
 
 function RazasListBox({razas}) {
     return (
-        <Panel header="Razas Disponibles">
+        <Panel header="Razas disponibles en la API">
             <ListBox
                 options={razas}
-                filter
                 listStyle={{ maxHeight: '400px' }}
                 className="w-full"
             />
