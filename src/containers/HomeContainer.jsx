@@ -14,7 +14,6 @@ function HomeContainer() {
                 >
 
                     <p className="m-0 text-start lh-base">
-                        Esta aplicación está diseñada para los amantes de los perros (profe pa la otra ponga una api de gatos).
                         Utilizando la API pública de <strong>Dog CEO</strong>, se pueden descubrir
                         imágenes aleatorias de diferentes razas de perros, y explorar el listado de razas
                         con las que cuenta la API.
