@@ -4,16 +4,16 @@ import {BrowserRouter} from 'react-router'
 import './index.scss'
 import App from './App.jsx'
 import { PrimeReactProvider } from 'primereact/api';
-import PersonajesProvider from './providers/PersonajesProvider.jsx'
+import PerritosProvider from './providers/PerritosProvider.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <PrimeReactProvider>
-      <PersonajesProvider>
+      <PerritosProvider>
         <BrowserRouter>
           <App />
         </BrowserRouter>
-      </PersonajesProvider>
+      </PerritosProvider>
     </PrimeReactProvider>
   </StrictMode>,
 )

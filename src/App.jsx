@@ -1,9 +1,8 @@
 import { useState } from 'react'
 import { Routes, Route } from 'react-router-dom'
-import UbicacionesContainer from './containers/UbicacionesContainer'
-import PersonajesContainer from './containers/PersonajesContainer'
-import { Menubar } from 'primereact/menubar';
-import HomeContainer from './containers/HomeContainer';
+import { Menubar } from 'primereact/menubar'
+import HomeContainer from './containers/HomeContainer'
+import PerritosContainer from './containers/PerritosContainer'
 //import PedidosContainer from './containers/PedidosContainer'
 
 function App() {
@@ -13,8 +12,8 @@ function App() {
       url: "/"
     },
     {
-      label: 'Api',
-      url: "/api"
+      label: 'Perritos',
+      url: "/perritos"
     },
   ]
 
@@ -26,7 +25,7 @@ function App() {
       <div className="row mt-3">
         <Routes>
           <Route path="/" element={<HomeContainer></HomeContainer>}></Route>
-          <Route path="/api" element={<PersonajesContainer></PersonajesContainer>}></Route>
+          <Route path="/perritos" element={<PerritosContainer/>}></Route>
         </Routes>
       </div>
     </div>
