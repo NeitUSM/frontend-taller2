@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const URL_PERSONAJES = "https://rickandmortyapi.com/api/character";
+const URL_PERSONAJES = "https://asdas.com/api/character";
 
 const getPersonajes = async () => {
     const response = await axios.get(URL_PERSONAJES)
