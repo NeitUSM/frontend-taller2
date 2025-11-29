@@ -5,30 +5,31 @@ import { getPerritos, getListaRazas } from '../services/PerritosService';
 function PerritosProvider({ children }) {
     const [perritos, setPerritos] = useState([]);
     const [razas, setRazas] = useState([]);
-    const [loading, setLoading] = useState(false);
+    const [loadingPerritos, setLoadingPerritos] = useState(false);
+    const [loadingRaza, setLoadingRaza] = useState(false);
     const [error, setError] = useState(null);
     const cargarPerritos = () => {
-        setLoading(true)
+        setLoadingPerritos(true)
         setError(null)
         getPerritos()
             .then((response) => setPerritos(response))
             .catch((e) => setError(e))
             .finally(() => {
-                setLoading(false)
+                setLoadingPerritos(false)
             })
     }
 
     const cargarRaza = () => {
-        setLoading(true)
+        setLoadingRaza(true)
         setError(null)
         getListaRazas()
         .then((response) => setRazas(response))
         .catch((e) => setError(e))
         .finally(() => {
-            setLoading(false)
+            setLoadingRaza(false)
         })
     }
-    const globalState = { cargarPerritos, cargarRaza, perritos, razas, loading, error }
+    const globalState = { cargarPerritos, cargarRaza, perritos, razas, loadingPerritos, loadingRaza, error }
     return (
         <PerritosContext.Provider value={globalState}>{children}</PerritosContext.Provider>
     )

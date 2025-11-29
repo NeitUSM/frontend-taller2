@@ -6,7 +6,7 @@ import PerritosCarousel from '../components/PerritosCarousel'
 import RazasListBox from '../components/RazasListBox';
 
 function PerritosContainer() {
-    const { cargarPerritos, cargarRaza, razas, perritos, error, loading } = useContext(PerritosContext)
+    const { cargarPerritos, cargarRaza, razas, perritos, error, loadingRaza, loadingPerritos } = useContext(PerritosContext)
     
     useEffect(() => {
         cargarPerritos();
@@ -17,7 +17,7 @@ function PerritosContainer() {
         return <Message text={error?.message} severity='error'></Message>
     }
 
-    if (loading) {
+    if (loadingRaza || loadingPerritos) {
         return <div className="flex justify-content-center"><ProgressSpinner /></div>
     }
 
